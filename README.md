@@ -12,12 +12,13 @@ https://raw.githubusercontent.com/ITzAkai/riwayati-plugins/main/plugins.min.json
 
 ---
 
-## المصادر المضمّنة (17 مصدراً)
+## المصادر المضمّنة (18 مصدراً)
 
 ### 1) مصادر جديدة ومخصصة
 | الاسم | الرابط | الإصدار | ملاحظة |
 |---|---|---|---|
 | **JLNovels** | https://jlnovels.com/ | 1.0.0 | روايات خفيفة يابانية (موشوكو تينسي، ري زيرو، فرييرن، وغيرها) عبر WordPress REST API |
+| **Linovels (مملكة الروايات)** | https://linovels.com/ | 1.0.0 | تصفح وبحث وقوائم فصول (الفصول التي ترجع `403` أو المقفلة بالعملات تُفتح عبر WebView داخل التطبيق) |
 | **ويكي مصدر العربي** | https://ar.wikisource.org/ | 1.0.0 | كتب وروايات عربية ومترجمة مجانية قانونياً (ملكية عامة، بدون إعلانات) |
 | **Riwyat (`riwyat.com`)** | https://riwyat.com/ | 1.0.0 | الدومين الأصلي لموقع فضاء الروايات |
 
@@ -47,7 +48,6 @@ https://raw.githubusercontent.com/ITzAkai/riwayati-plugins/main/plugins.min.json
 
 ## مواقع لم تُحوَّل بعد إلى Plugin (بشفافية)
 
-- **https://linovels.com/** — يحتوي على فصول مدفوعة بالعملات (`coins`) ويرجع `403` لطلبات الفصول.
 - **https://www.safahat.org/** — محمي بـ `403 Forbidden`.
 - **https://riwayatarab.com/** — تطبيق Next.js بدون API عام ظاهر للروايات.
 - **https://realmnovel.com/** — واجهة SPA بدون API عام ظاهر.
