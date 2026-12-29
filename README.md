@@ -10,6 +10,31 @@
 https://raw.githubusercontent.com/ITzAkai/riwayati-plugins/main/plugins.min.json
 ```
 
+## كتالوج كتب PDF (`books.min.json`)
+
+يدعم تطبيق **رواياتي (`v0.0.15+`)** داخل **المزيد → مكتبة PDF → استكشاف** ملف كتالوج JSON خاص بكتب PDF المباشرة (مع إمكانية إضافة روابط JSON مخصصة أخرى من زر الربط أعلى الشاشة):
+
+```
+https://raw.githubusercontent.com/ITzAkai/riwayati-plugins/main/books.min.json
+```
+
+تنسيق كل كتاب داخل `books.min.json`:
+```json
+{
+  "id": "unique-id",
+  "title": "عنوان الكتاب",
+  "author": "اسم المؤلف",
+  "coverUrl": "https://.../cover.jpg",
+  "pdfUrl": "https://.../book.pdf",
+  "sizeMB": 9.1,
+  "source": "archive.org",
+  "lang": "ar",
+  "summary": "نبذة قصيرة"
+}
+```
+
+يضم الكتالوج الافتراضي **12 عملاً أدبياً وكلاسيكياً عربياً مجانياً (ملكية عامة)** مع روابط تحميل PDF مباشرة وأغلفة.
+
 ---
 
 ## المصادر المضمّنة (18 مصدراً)
