@@ -29,6 +29,7 @@ https://raw.githubusercontent.com/ITzAkai/riwayati-plugins/main/books.min.json
   "sizeMB": 9.1,
   "source": "archive.org",
   "lang": "ar",
+  "genres": ["رواية", "تاريخي"],
   "summary": "نبذة قصيرة"
 }
 ```
